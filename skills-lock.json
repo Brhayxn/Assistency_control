@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "frontend-design-system": {
+      "source": "supercent-io/skills-template",
+      "sourceType": "github",
+      "computedHash": "c83be916c8b026d69537c389aa9cba662ed77144306360e704f6603833e4c96e"
+    }
+  }
+}
